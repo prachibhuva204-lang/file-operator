@@ -1,0 +1,46 @@
+python:-
+
+ Python is a programming language used for web development, software development, mathematics, and system scripting.
+
+ Python has an English-like simple syntax, making it very easy to learn.
+
+ Due to the simple syntax of Python, developers can write code in fewer lines compared to many other programming languages.
+
+ Python runs on an interpreter system, meaning that as soon as you write code, it can be run immediately. This allows for quick prototyping.
+
+ Python can be used both procedurally and in an object-oriented way.
+
+ 
+Types of mode to run the Python program:-
+
+
+Python provides us with built-in platforms like Shell and IDLE (Integrated Development Environment) where we can do Python coding.
+
+When installing Python, along with the Python program, Shell and IDLE also get installed as built-in platforms.
+
+There are 2 methods to run Python programs:
+
+1. Using Interpreter Mode
+
+2. Using Script Mode
+
+ 
+ Interpreter Mode:-
+
+ Interpreter mode means running the program line by line.
+
+ This means that as you enter each line, that line will be executed.
+
+ So, as you code one line and go to the next line or run it, you will see the output of the previous line.
+
+ Script mode:-
+
+ Script mode means running the program after it has been completely written.
+
+ In script mode, you create a file like any another programming language, write code in it, and then run that file. This allows us to see the output of the entire program at once.
+
+ This mode is used as the fundamental mode for developing.
+
+ [2026-07-28 20:45:28]
+today I enjoyed learning python programming.
+
